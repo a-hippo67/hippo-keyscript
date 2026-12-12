@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.workbuddy/
+
+# 生成的临时 AHK（04_showcase.ahk 是示例产物，保留）
+examples/01_quickstart.ahk
+examples/02_launcher.ahk
+examples/03_gui_tool.ahk
+*.log

@@ -1,0 +1,4 @@
+# 生成的 .ahk 按原始字节存：AHK v2 靠 BOM 判断 UTF-8，换行也不该被改写
+*.ahk -text
+*.py text
+*.md text
